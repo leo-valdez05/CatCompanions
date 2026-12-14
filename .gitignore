@@ -78,3 +78,9 @@ crashlytics-build.properties
 # secrets
 llm_config.json
 apikey.txt
+
+# junk
+.plastic/
+.vscode/
+ignore.conf
+*.slnx
