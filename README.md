@@ -5,9 +5,7 @@ Two AI cat companions float beside your head in VR and help you make decisions.
 give you opposing advice, check back later on how it went, and let you judge whose advice worked.
 
 **Team:** K.Abhinaya Karthik(SE24UCSE069), JohnDaniel (SE24UCSE070) · AR/VR course project
-**Explainer video:** ADD LINK
 
----
 
 ## 1. Requirements
 - Windows 10/11 laptop with a microphone and internet
@@ -21,7 +19,7 @@ give you opposing advice, check back later on how it went, and let you judge who
 | OpenXR Plugin, XR Plug-in Management | Headset support | https://docs.unity3d.com/Manual/com.unity.xr.openxr.html |
 | Input System, TextMesh Pro, URP | Push-to-talk, 3D text, rendering | built into Unity |
 | Groq API: gpt-oss-120b, gpt-oss-20b, whisper-large-v3-turbo, Orpheus TTS | Cat dialogue, decisions, speech to text, voices | https://console.groq.com/docs/models |
-| Angel cat 3D model (Sketchfab) | Both cats (Whiskers is our recolour) | ADD LINK, creator, licence |
+| Angel cat 3D model (Sketchfab) | Both cats (Whiskers is our recolour) |
 
 ## 3. What's in this repo
 | Folder / file | What it is |
@@ -151,7 +149,7 @@ Use this to see exactly which script goes on which GameObject. You copy two fold
 ## 7. Controls
 | Action | How |
 | --- | --- |
-| Talk to the cats | Hold **Ctrl**, speak, release |
+| Talk to the cats | Hold **Right Ctrl**, speak, release (no Right Ctrl? change `rightCtrlKey` to `ctrlKey` in `MicListener.cs`) |
 | Type instead | Text box at the bottom + **Send** |
 | Look around | XR simulator: hold the right mouse button and move the mouse |
 | Talk to one cat | Say its name ("Purr, ..." / "Whiskers, ...") |
@@ -177,4 +175,4 @@ Example: hold Ctrl and say *"I have a project due at midnight and I'm thinking o
 ## 9. Credits
 - Built with Unity, the XR Interaction Toolkit and OpenXR
 - AI models via the Groq API
-- Cat 3D model: Sketchfab (see link above)
+- Cat 3D model: Sketchfab:License:CC Attribution
